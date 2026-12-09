@@ -1,8 +1,7 @@
-// Client-confirmed openings, including the separate December 9 bonus day.
+// Client-confirmed openings. The December 9 bonus day was withdrawn.
 (() => {
   const weekends = [
     ['2026-11-20', 'November 20 & 21, 2026', '-06:00'],
-    ['2026-12-09', 'December 9, 2026', '-06:00', 1],
     ['2026-12-18', 'December 18 & 19, 2026', '-06:00'],
     ['2027-01-15', 'January 15 & 16, 2027', '-06:00'],
     ['2027-02-19', 'February 19 & 20, 2027', '-06:00'],
@@ -31,7 +30,7 @@
     return {
       dateLabel: weekend?.label || 'Every third weekend of the month',
       hoursLabel: weekend?.days === 1 ? 'Wednesday · 10 am–5 pm' : 'Friday & Saturday · 10 am–5 pm', countdown,
-      special: weekend?.date === '2026-12-09' ? 'Bonus shopping day' : weekend?.date === '2026-12-18' ? 'Christmas sale weekend' : '',
+      special: weekend?.date === '2026-12-18' ? 'Christmas sale weekend' : '',
       holidayOffer: now < Date.parse('2026-12-19T17:00:00-06:00') ? 'December 18 & 19: 50% off Christmas inventory.' : '',
       calendar: weekend ? `assets/calendar/cherry-picked-chaos-${weekend.date}.ics` : null,
       session

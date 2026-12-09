@@ -66,3 +66,6 @@ FAQs now live on faq.html, linked from public footers and the town guide. The gu
 
 ## Holiday openings confirmed November 24, 2026
 Wednesday, December 9, 2026 is a bonus shopping day, 10 am–5 pm Texas time. It is separate from the December 18–19 Christmas sale weekend. Christmas inventory is 50% off on December 18 and 19 only; do not apply that promotion to December 9 or other merchandise. The bonus-day ICS contains one event. The December weekend ICS retains the two existing event UIDs, with the sale noted and sequence incremented. The hero countdown advances from the single Wednesday session to the Friday/Saturday weekend, and its sale callout expires after December 19 at 5 pm Texas time. The past November ticket was removed from the visible calendar.
+
+## Bonus day withdrawn — December 9, 2026
+The user withdrew the Wednesday, December 9 bonus ticket. It is removed from opening.js, the hero fallback and the visible calendar; the hero now advances directly to the December 18–19 Christmas sale weekend. Do not restore the bonus day. The unlinked 2026-12-09 ICS file remains in assets/calendar for reference only.
