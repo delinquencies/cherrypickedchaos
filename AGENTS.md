@@ -69,3 +69,6 @@ Wednesday, December 9, 2026 is a bonus shopping day, 10 am–5 pm Texas time. It
 
 ## Bonus day withdrawn — December 9, 2026
 The user withdrew the Wednesday, December 9 bonus ticket. It is removed from opening.js, the hero fallback and the visible calendar; the hero now advances directly to the December 18–19 Christmas sale weekend. Do not restore the bonus day. The unlinked 2026-12-09 ICS file remains in assets/calendar for reference only.
+
+## Vintage lookbook — December 2026
+`index.html#lookbook` sits directly below the Freshly Picked gallery and shows all seven `assets/jackie-*.webp` photos as an editorial "Strike a pose. Make it vintage." carousel. It is static markup that scrolls without JavaScript; next-level.js reuses `initPhotoGallery` for its own arrows, counter ("Look n of 7") and keyboard controls, independent of the shop gallery. Styles extend the gallery-track rules in next-level.css (3:4 portrait frames, light cropping). Its disclosure says the pieces were styled for the camera and may not be in the shop: never add prices, availability or purchase language to it. Credit for the photos or model is not yet confirmed.

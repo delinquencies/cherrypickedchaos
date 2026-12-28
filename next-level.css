@@ -213,3 +213,12 @@
 .ticket-bonus-note,.ticket-sale{margin:12px 0 0;font-size:.72rem;line-height:1.45}.ticket-sale strong{display:block;font-family:var(--serif);font-size:1.3rem;line-height:1.2}.christmas-sale-ticket .date-ticket-edition{border-bottom:1px dashed currentColor;padding-bottom:8px}
 
 /* Separate bonus-day and Christmas-sale callouts. */
+
+/* Vintage lookbook: an editorial companion to the shop gallery, reusing its carousel. */
+.lookbook-sticker{background:var(--paper);outline-color:var(--paper);border-color:var(--cherry);color:var(--cherry);transform:rotate(-9deg);line-height:1.15}
+.lookbook-disclosure{border-left-color:var(--cherry);color:var(--ink)}
+.lookbook-track{scrollbar-color:#bf7888 #f7c9cf}
+.lookbook-track .gallery-card,.lookbook-track .gallery-card:hover{border-color:#efb7bf;box-shadow:0 5px 0 #e9a7b2}
+.lookbook-track .gallery-card>img{aspect-ratio:3/4;object-fit:cover;object-position:50% 30%}
+.lookbook-track .gallery-card figcaption span{margin-top:6px;font:500 .82rem/1.5 'Plus Jakarta Sans',system-ui,sans-serif;color:var(--muted)}
+.lookbook-section .gallery-hint{color:var(--ink)}

@@ -3,6 +3,7 @@ function initPhotoGallery(track, toolbar) {
   const count = toolbar.querySelector('.gallery-count');
   const buttons = [...toolbar.querySelectorAll('[data-gallery-step]')];
   const photos = [...track.children];
+  const label = track.dataset.countLabel || 'Photo';
   if (photos.length < 2) return;
 
   function position() {
@@ -16,8 +17,8 @@ function initPhotoGallery(track, toolbar) {
   function updateControls() {
     const { visible, last, first } = position();
     const text = visible === 1
-      ? `Photo ${first + 1} of ${photos.length}`
-      : `Photos ${first + 1}–${Math.min(first + visible, photos.length)} of ${photos.length}`;
+      ? `${label} ${first + 1} of ${photos.length}`
+      : `${label}s ${first + 1}–${Math.min(first + visible, photos.length)} of ${photos.length}`;
     if (count.textContent !== text) count.textContent = text;
     buttons[0].setAttribute('aria-disabled', String(first === 0));
     buttons[1].setAttribute('aria-disabled', String(first === last));
@@ -41,7 +42,8 @@ function initPhotoGallery(track, toolbar) {
   });
   track.addEventListener('scroll', updateControls, { passive: true });
   new ResizeObserver(updateControls).observe(track);
-  track.setAttribute('aria-describedby', 'gallery-hint');
+  const hint = toolbar.querySelector('.gallery-hint');
+  if (hint?.id) track.setAttribute('aria-describedby', hint.id);
   toolbar.hidden = false;
   updateControls();
 }
@@ -107,6 +109,10 @@ document.addEventListener('DOMContentLoaded', () => {
   }
   addEventListener('scroll', parallax, {passive:true});
   wide.addEventListener('change', parallax); motion.addEventListener('change', parallax);
+
+  // The vintage lookbook is static markup; it scrolls without JavaScript and gains controls here.
+  const lookbook = document.getElementById('lookbook-photos');
+  if (lookbook) initPhotoGallery(lookbook, lookbook.closest('.lookbook-gallery').querySelector('.gallery-toolbar'));
 
   // Keep the illustrations as a fallback when approved photos can't be loaded.
   fetch('treasures.json?v=shop-gallery-1').then(response => {

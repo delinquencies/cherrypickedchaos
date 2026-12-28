@@ -53,3 +53,7 @@ The VIP drawer and standalone invitation were removed. Contact now prepares an e
 
 ## Christmas schedule update
 The December 9, 2026 bonus opening was withdrawn and no longer appears on the site. The Christmas inventory sale is the December 18–19 weekend: 50% off Christmas inventory.
+
+## Vintage lookbook
+
+Below Freshly Picked, the homepage lookbook shows seven styled vintage fashion photos (`assets/jackie-*.webp`) in a separate swipe/arrow carousel that shares the gallery's controls and styles. It is presented as inspiration, not merchandise: the copy says pieces may not be in the shop.
